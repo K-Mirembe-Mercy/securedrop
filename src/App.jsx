@@ -1,7 +1,11 @@
 import { useEffect, useState } from 'react';
+import { Amplify } from 'aws-amplify';
 import { generateClient } from 'aws-amplify/data';
+import outputs from '../amplify_outputs.json';
 
+Amplify.configure(outputs);
 const client = generateClient();
+
 async function call(request) {
   const { data, errors } = await request;
   if (errors?.length) throw new Error(errors[0].message);

@@ -1,0 +1,19 @@
+:root{--ink:#102a43;--bg:#eef3f8;--card:#fff;--blue:#1747d1;--amber:#f2a900;--red:#b42318;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:2rem 1rem}
+h1{font-size:3rem;margin:0;letter-spacing:-.02em}.lead{margin-top:0}
+.panel{background:var(--card);border-top:8px solid var(--amber);border-radius:4px;padding:1.25rem;margin-bottom:2rem}
+.drop{display:grid;text-align:center;gap:.4rem;padding:1.5rem;border:2px dashed var(--blue);border-radius:8px;overflow-wrap:anywhere}
+.drop input{justify-self:center;max-width:100%}
+fieldset{border:0;padding:0;margin:1rem 0}
+button{font:inherit;font-weight:700;background:var(--blue);color:#fff;border:2px solid var(--blue);border-radius:6px;padding:.6rem 1.1rem;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--amber)}
+.chip{background:transparent;color:var(--blue);padding:.3rem .8rem;margin:0 .5rem .25rem 0}
+.chip[aria-pressed=true]{background:var(--blue);color:#fff}
+.danger{color:var(--red);border-color:var(--red)}
+ul{list-style:none;padding:0}
+li{background:var(--card);padding:1rem;margin-bottom:.75rem;border-radius:4px;display:flex;flex-wrap:wrap;gap:.25rem .5rem;overflow-wrap:anywhere}
+li strong,li span,li progress{width:100%}
+progress{height:6px;accent-color:var(--amber)}
+.closed{opacity:.6}
